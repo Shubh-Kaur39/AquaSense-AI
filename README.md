@@ -144,7 +144,7 @@ AquaSense-AI/
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/<your-username>/AquaSense-AI.git
+   git clone https://github.com/Shubh-Kaur39/AquaSense-AI.git
    ```
 2. Open [Google Colab](https://colab.research.google.com/).
 3. Upload `AquaSense_AI.ipynb`.
