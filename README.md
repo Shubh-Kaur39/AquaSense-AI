@@ -136,8 +136,14 @@ Accuracy alone can be misleading when classes are imbalanced, so I focused on re
 ```
 AquaSense-AI/
 │
-├── AquaSense_AI.ipynb    # Main notebook (full analysis and modelling)
-└──  README.md             # Project documentation
+├── AquaSense_AI.ipynb
+├── README.md
+│
+└── images/
+    ├── class_distribution.png
+    ├── feature_importance.png
+    ├── confusion_matrix.png
+    └── model_comparison.png
 ```
 
 ## 🚀 How to Run
@@ -150,6 +156,22 @@ AquaSense-AI/
 3. Upload `AquaSense_AI.ipynb`.
 4. Download the dataset from the [dataset repository](https://github.com/rzese/Intra-Domestic-Water-Leaks-Dataset) and upload the file required by the notebook.
 5. Run the notebook cells in order.
+
+
+## 📸 Project Visualisations
+
+### 1. Class Distribution
+![Class Distribution](images/class_distribution.png)
+
+### 2. Feature Importance
+![Feature Importance](images/feature_importance.png)
+
+### 3. Confusion Matrix
+![Confusion Matrix](images/confusion_matrix.png)
+
+### 4. Model Performance Comparison
+![Model Comparison](images/model_comparison.png)
+
 
 ## 👩‍💻 Author
 
